@@ -1,0 +1,11 @@
+{
+  "name": "playtest-team",
+  "private": true,
+  "type": "module",
+  "description": "Eleven simulated players that playtest a game's simulation",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "test": "node --test --experimental-test-coverage --test-coverage-lines=80 'tests/*.test.mjs' && node examples/lemonade-stand/team.mjs 60 --check",
+    "team": "node examples/lemonade-stand/team.mjs 60"
+  }
+}
